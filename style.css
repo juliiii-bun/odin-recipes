@@ -14,6 +14,34 @@ h1 {
 h2 {
     font-size: 30px;
     color: #4A3F35;
+    text-align: center;
+}
+
+p,
+ul,
+ol {
+    color: #4A3F35;
+    font-size: medium;
+    text-align: left;
+}
+
+em,
+strong {
+    color: #E8C5C8;
+}
+
+.images,
+.image-boba {
+    width: 310px;
+    height: 310px;
+    margin: 1px;
+    padding: 5px;
+    background-color: #FFD1DC;
+}
+
+.image-boba {
+    width: 310px;
+    height: 410px;
 }
 
 .home {
