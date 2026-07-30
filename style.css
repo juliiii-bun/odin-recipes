@@ -2,6 +2,16 @@ body {
     background-color: #FDFBF7;
     text-align: left;
     font-family: Fredoka, Quicksand, Monaco, monospace;
+    box-sizing: border-box;
 }
 
+h1 {
+    font-size: 50px;
+    text-align: center;
+    color: #4A3F35;
+}
 
+.link {
+    color: #E05275;
+    font-size: large;
+}
