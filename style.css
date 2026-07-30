@@ -11,6 +11,16 @@ h1 {
     color: #4A3F35;
 }
 
+h2 {
+    font-size: 30px;
+    color: #4A3F35;
+}
+
+.home {
+    font-size: large;
+    color: #D1415A;
+}
+
 .link {
     color: #E05275;
     font-size: large;
